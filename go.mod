@@ -3,7 +3,7 @@ module github.com/git-pkgs/swhid-wasm
 go 1.27.4
 
 require (
-	github.com/git-pkgs/archives v0.12.0
+	github.com/git-pkgs/archives v0.13.0
 	github.com/git-pkgs/purl v0.3.0
 	github.com/git-pkgs/registries v0.15.0
 	github.com/git-pkgs/swhid-go v0.1.2-0.20261203140330-6d9a50426c50
