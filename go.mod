@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/git-pkgs/archives v0.13.0
 	github.com/git-pkgs/purl v0.3.0
-	github.com/git-pkgs/registries v0.15.0
+	github.com/git-pkgs/registries v0.16.0
 	github.com/git-pkgs/swhid-go v0.1.2-0.20261203140330-6d9a50426c50
 )
 
@@ -21,8 +21,10 @@ require (
 	github.com/package-url/packageurl-go v0.1.7 // indirect
 	github.com/pjbgf/sha1cd v0.7.0 // indirect
 	github.com/stretchr/testify v1.11.1 // indirect
-	github.com/ulikunitz/xz v0.5.17 // indirect
+	github.com/ulikunitz/xz v0.5.18 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.58.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
